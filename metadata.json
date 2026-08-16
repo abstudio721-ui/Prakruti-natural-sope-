@@ -1,0 +1,6 @@
+{
+  "name": "Prakriti Soap",
+  "description": "Pure by Nature, Gentle on You. Handcrafted botanical soaps for everyday wellness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
